@@ -1,0 +1,14 @@
+.login-card {
+  max-width: 400px;
+  margin: 2rem auto;
+}
+
+.p-field {
+  margin-bottom: 1.5rem;
+}
+
+.p-field label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}

@@ -1,1 +1,13 @@
-<p>login works!</p>
+<p-card header="Login" class="login-card">
+  <form [formGroup]="loginForm" (ngSubmit)="onLogin()">
+    <div class="p-field">
+      <label for="username">Username</label>
+      <input pInputText id="username" formControlName="username" placeholder="Enter your username" />
+    </div>
+    <div class="p-field">
+      <label for="password">Password</label>
+      <p-password id="password" formControlName="password" placeholder="Enter your password" styleClass="w-full" />
+    </div>
+    <p-button type="submit" label="Login" [disabled]="!loginForm.valid" styleClass="w-full" />
+  </form>
+</p-card>
